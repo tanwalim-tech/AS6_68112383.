@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TANWA STORE</h1>
+  <div>🛒 ตะกร้า (<span id="cart-count">0</span>)</div>
+</header>
+
+<section class="products">
+
+  <!-- 1 -->
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="เสื้อยืด" class="product-img">
+    <div class="product-info">
+      <h3>เสื้อยืด Oversize</h3>
+      <p>ราคา 490 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="กางเกง" class="product-img">
+    <div class="product-info">
+      <h3>กางเกง Cargo</h3>
+      <p>ราคา 890 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="product">
+    <img src="https://the-adjective.com/cdn/shop/files/WnMuqJ9mvQhTMiz6WH4ivf.png?v=1731820396&width=1946" alt="แจ็คเก็ต" class="product-img">
+    <div class="product-info">
+      <h3>แจ็คเก็ต Denim</h3>
+      <p>ราคา 1290 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="product">
+    <img src="https://socialartprints.co/wp-content/uploads/2021/05/product-mockup-6.9.jpg" alt="ฮู้ดดี้" class="product-img">
+    <div class="product-info">
+      <h3>เสื้อ Hoodie</h3>
+      <p>ราคา 990 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="product">
+    <img src="https://th.mlb-korea.com/cdn/shop/collections/Category_Shoes_2048x600_crop_top.jpg?v=1759251611" alt="รองเท้า" class="product-img">
+    <div class="product-info">
+      <h3>รองเท้า Sneakers</h3>
+      <p>ราคา 1590 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="product">
+    <img src="https://img.lazcdn.com/g/p/ddb234e643d8c14bacf217185f59074a.jpg_720x720q80.jpg" alt="หมวก" class="product-img">
+    <div class="product-info">
+      <h3>หมวกแฟชั่น</h3>
+      <p>ราคา 390 บาท</p>
+      <button onclick="addToCart()">เพิ่มลงตะกร้า</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<section class="contact">
+    <h2>ติดต่อเรา</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="ชื่อของคุณ" required>
+      <input type="email" placeholder="อีเมล" required>
+      <textarea placeholder="ข้อความ" rows="5" required></textarea>
+      <button type="submit">ส่งข้อความ</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+  
+  <header>
+    <div class="logo">
+      <h1>TANWA STORE</h1>
+    </div>
+  
+    <div class="header-right">
+      <input type="text" id="searchInput" placeholder="ค้นหา...">
+  
+      <select id="categoryFilter">
+        <option value="all">ทั้งหมด</option>
+        <option value="shirt">เสื้อ</option>
+        <option value="pants">กางเกง</option>
+        <option value="jacket">แจ็คเก็ต</option>
+        <option value="shoes">รองเท้า</option>
+        <option value="accessory">เครื่องประดับ</option>
+      </select>
+  
+      <div class="cart">
+        🛒 (<span id="cart-count">0</span>)
+      </div>
+    </div>
+  </header>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ติดต่อฉัน</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 80px;
+    background: #f4f4f4;
+  }
+
+  .card {
+    background: white;
+    width: 300px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+
+  .social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+
+  .social-btn img {
+    width: 28px;
+    margin-right: 10px;
+  }
+
+  .line {
+    background-color: #06C755;
+  }
+
+  .ig {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  }
+
+  .social-btn:hover {
+    opacity: 0.8;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>ติดต่อฉัน</h2>
+
+  <!-- LINE -->
+  <a class="social-btn line" href="https://line.me/ti/p/fn8BrFXEdn" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/124/124027.png" alt="LINE">
+    เพิ่มเพื่อน LINE
+  </a>
+
+  <!-- Instagram -->
+  <a class="social-btn ig" href="https://www.instagram.com/sripatum_spu/?hl=en" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+    ติดตาม Instagram
+  </a>
+
+</div>
+
+</body>
+</html>
+  
